@@ -1,7 +1,7 @@
 {:paths ["src/main/clojure" "src/main/resources"]
  :deps {
-   org.clojure/clojure {:mvn/version "1.12.7"}
-   org.clojure/tools.deps.edn {:mvn/version "0.10.63"}
+   org.clojure/clojure {:mvn/version "1.12.8"}
+   org.clojure/tools.deps.edn {:mvn/version "0.11.67"}
    eu.maveniverse.maven.mima/context {:mvn/version "2.4.48"}
    eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.48"}
    eu.maveniverse.maven.mima.extensions/mhc4 {:mvn/version "2.4.48"}
@@ -15,7 +15,7 @@
    :test {:extra-paths ["src/test/clojure"]}
 
    ;; clj -M:lint
-   :lint {:replace-deps {clj-kondo/clj-kondo {:mvn/version "2026.08.04"}}
+   :lint {:replace-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.01"}}
           :main-opts ["-m" "clj-kondo.main" "--lint" "src/main/clojure" "--lint" "src/test/clojure"]}
 
    ;; clj -M:cve

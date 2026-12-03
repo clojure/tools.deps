@@ -21,7 +21,7 @@
   <properties>
     <!-- used for build -->
     <clojure.warnOnReflection>true</clojure.warnOnReflection>
-    <clojure.version>1.12.7</clojure.version>
+    <clojure.version>1.12.8</clojure.version>
     <mimaVersion>2.4.48</mimaVersion>
   </properties>
 
@@ -34,7 +34,7 @@
     <dependency>
       <groupId>org.clojure</groupId>
       <artifactId>tools.deps.edn</artifactId>
-      <version>0.10.63</version>
+      <version>0.11.67</version>
     </dependency>
     <dependency>
       <groupId>eu.maveniverse.maven.mima</groupId>
