@@ -3,6 +3,9 @@ Changelog
 
 *Also see [Tools and installer changelog](https://github.com/clojure/brew-install/blob/1.12.4/CHANGELOG.md)*
 
+* 0.33.1664 on Dec 22, 2026
+  * Fixes Maven DefaultModelValidator concurrency issue
+  * Update deps to latest
 * 0.33.1655 on Dec 3, 2026
   * Update to Clojure 1.12.8, tools.deps.edn 0.11.67
 * 0.32.1650 on Nov 18, 2026
