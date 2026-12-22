@@ -2,11 +2,11 @@
  :deps {
    org.clojure/clojure {:mvn/version "1.12.8"}
    org.clojure/tools.deps.edn {:mvn/version "0.11.67"}
-   eu.maveniverse.maven.mima/context {:mvn/version "2.4.48"}
-   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "2.4.48"}
-   eu.maveniverse.maven.mima.extensions/mhc4 {:mvn/version "2.4.48"}
-   eu.maveniverse.maven.mima.extensions/mmr {:mvn/version "2.4.48"}
-   org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.1.13"}
+   eu.maveniverse.maven.mima/context {:mvn/version "3.0.4"}
+   eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "3.0.4"}
+   eu.maveniverse.maven.mima.extensions/mhc4 {:mvn/version "3.0.4"}
+   eu.maveniverse.maven.mima.extensions/mmr {:mvn/version "3.0.4"}
+   org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.2.23"}
    org.clojure/data.xml {:mvn/version "0.2.0-alpha11"}
    org.clojure/tools.gitlibs {:mvn/version "2.6.217"}
    org.clojure/tools.cli {:mvn/version "1.4.256"}
