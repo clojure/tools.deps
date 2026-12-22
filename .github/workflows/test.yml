@@ -11,7 +11,7 @@ jobs:
       matrix:
         os: [ubuntu-latest] # macOS-latest, windows-latest]
         java-version: ["17", "21", "25"]
-        clojure-version: ["1.11.4", "1.12.7"]
+        clojure-version: ["1.11.4", "1.12.8"]
     runs-on: ${{ matrix.os }}
     steps:
     - uses: actions/checkout@v6
