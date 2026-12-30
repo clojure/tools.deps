@@ -6,7 +6,7 @@
    eu.maveniverse.maven.mima.runtime/standalone-static {:mvn/version "3.0.4"}
    eu.maveniverse.maven.mima.extensions/mhc4 {:mvn/version "3.0.4"}
    eu.maveniverse.maven.mima.extensions/mmr {:mvn/version "3.0.4"}
-   org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.2.29"}
+   org.clojure/tools.deps.maven-s3-transporter {:mvn/version "0.2.34"}
    org.clojure/data.xml {:mvn/version "0.2.0-alpha11"}
    org.clojure/tools.gitlibs {:mvn/version "2.6.217"}
    org.clojure/tools.cli {:mvn/version "1.4.256"}
