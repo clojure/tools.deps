@@ -3,7 +3,7 @@ Changelog
 
 *Also see [Tools and installer changelog](https://github.com/clojure/brew-install/blob/1.12.4/CHANGELOG.md)*
 
-* next
+* 0.33.1674 on Dec 30, 2026
   * TDEPS-287 Fix issue with loading local jars with pom.xml
   * TDEPS-286 Set changed Maven resolver 2 property for user agent
   * Update to latest tools.deps.maven-s3-transporter
