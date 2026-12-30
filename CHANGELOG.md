@@ -3,6 +3,8 @@ Changelog
 
 *Also see [Tools and installer changelog](https://github.com/clojure/brew-install/blob/1.12.4/CHANGELOG.md)*
 
+* next
+  * TDEPS-286 Set changed Maven resolver 2 property for user agent
 * 0.33.1664 on Dec 22, 2026
   * Fixes Maven DefaultModelValidator concurrency issue
   * Update deps to latest
