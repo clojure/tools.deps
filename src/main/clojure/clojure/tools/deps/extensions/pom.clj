@@ -22,8 +22,12 @@
     ;; maven-model-builder
     [org.apache.maven.model.building DefaultModelBuildingRequest DefaultModelBuilderFactory ModelSource FileModelSource]
     [org.apache.maven.model.resolution ModelResolver]
+    ;; maven-resolver-api
+    [org.eclipse.aether RepositorySystem RepositorySystemSession]
     ;; maven-resolver-impl
     [org.eclipse.aether.impl RemoteRepositoryManager]
+    ;; mima context
+    [eu.maveniverse.maven.mima.context Context]
     ;; mima mmr extension
     [eu.maveniverse.maven.mima.extensions.mmr.internal ModelResolverImpl]
     ;; maven-model
@@ -34,13 +38,13 @@
 (set! *warn-on-reflection* true)
 
 (defn- model-resolver
-  ^ModelResolver [{:keys [mvn/repos mvn/local-repo]} settings]
+  ^ModelResolver [{:keys [mvn/repos mvn/local-repo]} _settings]
   (let [local-repo (or local-repo @maven/cached-local-repo)
-        context (maven/make-context local-repo settings)
-        system (.repositorySystem context)
-        session (.repositorySystemSession context)
+        context ^Context (session/retrieve :mvn/context #(maven/make-context :local-repo local-repo))
+        system ^RepositorySystem (session/retrieve :mvn/system #(maven/make-system context))
+        session ^RepositorySystemSession (session/retrieve :mvn/session #(maven/make-system-session context))
         repo-mgr ^RemoteRepositoryManager (.. context lookup (lookup RemoteRepositoryManager) (orElse nil))
-        repos (maven/remote-repos system session repos)]
+        repos (maven/remote-repos system session (merge maven/standard-repos repos))]
     (ModelResolverImpl. system session nil "project" repo-mgr repos)))
 
 (defn read-model
