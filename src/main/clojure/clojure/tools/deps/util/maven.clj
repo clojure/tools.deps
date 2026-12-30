@@ -178,8 +178,8 @@
    RepositorySystemSession (with mirror/proxy/auth selectors configured from
    settings.xml or the supplied Settings), and a Lookup for resolver components."
   (^Context [& {:keys [settings local-repo]}]
-   (when-not (System/getProperty "aether.connector.userAgent")
-     (System/setProperty "aether.connector.userAgent" "tools.deps"))
+   (when-not (System/getProperty "aether.transport.http.userAgent")
+     (System/setProperty "aether.transport.http.userAgent" "tools.deps"))
    (.create ^eu.maveniverse.maven.mima.context.Runtime @the-runtime
      (.build
        (cond-> (-> (ContextOverrides/create)
