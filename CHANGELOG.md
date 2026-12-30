@@ -5,6 +5,7 @@ Changelog
 
 * next
   * TDEPS-286 Set changed Maven resolver 2 property for user agent
+  * Update to latest tools.deps.maven-s3-transporter
 * 0.33.1664 on Dec 22, 2026
   * Fixes Maven DefaultModelValidator concurrency issue
   * Update deps to latest
